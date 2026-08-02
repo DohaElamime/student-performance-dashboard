@@ -1,0 +1,16 @@
+ID,Nom,Age,Sexe,Ville,Classe,Math,Physique,Francais,Anglais,Absences
+1,Ali,22,M,Rabat,A,15,14,13,16,2
+2,Sara,20,F,Casablanca,A,18,17,19,18,1
+3,Omar,23,M,Fes,B,12,13,11,10,5
+4,Doha,21,F,Casablanca,B,17,18,16,19,0
+5,Yassine,24,M,Rabat,A,10,11,12,10,7
+6,Salma,22,F,Tanger,B,19,18,17,20,1
+7,Amine,21,M,Fes,A,14,15,13,14,3
+8,Nadia,20,F,Rabat,B,16,15,18,17,2
+9,Karim,25,M,Casablanca,A,9,10,8,11,8
+10,Hicham,23,M,Tanger,B,13,12,14,15,4
+11,Meriem,22,F,Rabat,A,17,16,18,19,1
+12,Youssef,24,M,Marrakech,C,15,14,15,16,2
+13,Imane,21,F,Agadir,C,18,17,16,18,0
+14,Hamza,22,M,Agadir,A,11,12,10,13,5
+15,Asmae,23,F,Marrakech,B,14,15,16,14,2

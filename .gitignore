@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environnements
+.venv/
+env/
+student-dashboard/
+
+# Export
+exports/
+reports/*.pdf
+*.xlsx
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
